@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "resume": "Name: Arun Kumar. Python developer with 3 years of experience. Skilled in Python, SQL, Django and AWS.",
+    "expected": {
+      "name": "Arun Kumar",
+      "skills": ["Python", "SQL", "Django", "AWS"],
+      "years_experience": 3
+    }
+  },
+  {
+    "id": 2,
+    "resume": "Name: Priya Sharma. Data analyst with 2 years of experience. Experienced in Excel, Python, Power BI and SQL.",
+    "expected": {
+      "name": "Priya Sharma",
+      "skills": ["Excel", "Python", "Power BI", "SQL"],
+      "years_experience": 2
+    }
+  },
+  {
+    "id": 3,
+    "resume": "Name: Rahul Verma. Machine learning engineer with 5 years of experience. Skills include Python, TensorFlow, Scikit-learn and Machine Learning.",
+    "expected": {
+      "name": "Rahul Verma",
+      "skills": ["Python", "TensorFlow", "Scikit-learn", "Machine Learning"],
+      "years_experience": 5
+    }
+  },
+  {
+    "id": 4,
+    "resume": "Name: Sneha Reddy. Frontend developer with 1 year of experience. Skilled in HTML, CSS, JavaScript and React.",
+    "expected": {
+      "name": "Sneha Reddy",
+      "skills": ["HTML", "CSS", "JavaScript", "React"],
+      "years_experience": 1
+    }
+  },
+  {
+    "id": 5,
+    "resume": "Name: Vikram Patel. Backend developer with 4 years of experience. Experienced in Java, Spring Boot, MySQL and Docker.",
+    "expected": {
+      "name": "Vikram Patel",
+      "skills": ["Java", "Spring Boot", "MySQL", "Docker"],
+      "years_experience": 4
+    }
+  }
+]
