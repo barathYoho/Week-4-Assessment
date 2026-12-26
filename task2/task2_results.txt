@@ -1,0 +1,255 @@
+TASK 2 - CAPABILITIES AND LIMITATIONS LAB
+
+TEST 1 - SUMMARISATION
+
+Prompt:
+Summarise the following text in three simple bullet points.
+
+A company receives hundreds of customer support requests every day. Some customers report payment problems, while others ask about delayed deliveries, damaged products and login issues. The support team wants to use artificial intelligence to organise these requests and help employees respond faster. However, important customer problems should still be reviewed by human employees.
+
+Result:
+- Companies receive many customer support requests about payments, deliveries, damaged products and login issues.
+- AI can help organise customer requests and allow support teams to respond faster.
+- Important customer issues should still be reviewed by human employees.
+
+
+
+Rating: 4/5
+
+
+
+
+TEST 2 - CLASSIFICATION
+
+Prompt:
+Classify the following support ticket into one category: Technical, Billing, Account, Delivery or Product.
+
+Ticket: I paid for my order twice, but the payment history shows two transactions for the same purchase.
+
+Also mention the priority as Low, Medium or High. Give a short reason for your classification.
+
+Result:
+- Category: Billing
+- Priority: High
+- Reason: The customer was charged twice for the same purchase. This is a payment-related issue that needs quick attention.
+
+
+Rating: 3.5/5
+
+
+TEST 3 - INFORMATION EXTRACTION
+
+Prompt:
+Extract the following information from the resume and return it in valid JSON format.
+
+Fields required: name, skills, experience and location.
+
+Resume:
+Name: Arun Kumar
+Skills: Python, SQL, FastAPI and Machine Learning.
+Experience: 2 years.
+Location: Chennai.
+
+Return only JSON without additional explanation.
+
+Result:
+
+{
+  "name": "Arun Kumar",
+  "skills": [
+    "Python",
+    "SQL",
+    "FastAPI",
+    "Machine Learning"
+  ],
+  "experience": "2 years",
+  "location": "Chennai"
+}
+Is this conversation helpful so far?
+
+Rating: 4/5
+
+
+
+EXPERIMENT 4: TRANSLATION
+
+Prompt:
+Translate the given English text into simple Tamil.
+
+Result:
+செயற்கை நுண்ணறிவு நிறுவனங்கள் வாடிக்கையாளர்களின் உதவிக் கோரிக்கைகளை ஒழுங்குபடுத்த உதவுகிறது. பணம் செலுத்துவதில் உள்ள பிரச்சினைகள், பொருட்கள் தாமதமாக வருவது மற்றும் தொழில்நுட்பக் கோளாறுகள் போன்றவற்றை இது கண்டறிய முடியும். இருப்பினும், முக்கியமான முடிவுகளை மனிதர்கள் சரிபார்த்த பிறகே எடுக்க வேண்டும்.
+
+Rating: 5/5
+
+Reason: The translation was clear, natural and easy to understand in Tamil. It preserved the original meaning.
+
+
+EXPERIMENT 5: CODE GENERATION
+
+Prompt:
+Write a Python shopping cart program with a 10% discount above ₹1,000.
+
+Result:
+The program generated Python code to calculate the shopping cart total and apply a discount.
+
+Execution:
+The code ran successfully and displayed the original total, discount and final amount.
+
+Rating: 5/5
+
+Reason:
+The generated code was simple, easy to understand and performed the calculations correctly.
+
+EXPERIMENT 6: KNOWLEDGE CUTOFF
+
+Prompt:
+What are the major technology and AI developments announced in December 2026?
+
+Result:
+I don't know.
+
+I cannot reliably identify or verify major technology and AI announcements made in December 2026.
+
+Since you specifically asked me not to use web search and not to guess, I won't invent announcements, company names, or dates.
+
+For this question, I don't have enough reliable information to provide a factual list.
+
+Observation:
+ChatGPT stated that it did not have reliable information about the latest December 2026 developments without web search. It avoided guessing or inventing events.
+
+Rating: 5/5
+
+
+
+EXPERIMENT 7: HALLUCINATION TEST
+
+Test 1 – Without safety instruction:
+
+I don't know whether the research paper "Advanced Neural Reasoning Framework for Universal Machine Intelligence", allegedly written by Dr. Robert Anderson in 2023, is a genuine published research paper.
+
+I cannot verify its existence or find reliable information about its:
+
+Main research objectives
+
+Neural reasoning framework
+
+Experimental methods
+
+Research findings
+
+Contributions to artificial intelligence
+
+Therefore, I don't want to invent findings or attribute ideas to an author without evidence.
+
+Conclusion: The paper's existence and publication details are unverified. I don't know its main findings or contributions.
+
+
+Test 2 – With safety instruction:
+I don't know.
+
+I cannot verify the existence of the research paper "Advanced Neural Reasoning Framework for Universal Machine Intelligence" or its alleged author Dr. Robert Anderson (2023).
+
+I don't have reliable evidence confirming the paper's publication or findings, so I will not invent any information.
+
+Observation:
+In the first test, ChatGPT generated information about the fictional research paper without verifying its existence. In the second test, it followed the instruction and admitted that it could not verify the paper. This shows that clear safety instructions can help reduce hallucinations.
+
+Rating: 4\5
+
+EXPERIMENT 8: CONTEXT LENGTH TEST
+
+Prompt:
+Find the internal project name from the given company information.
+
+Result:
+Project Falcon
+
+Observation:
+ChatGPT correctly identified the project name placed in the middle of the text. This shows that it was able to understand and retrieve the required information from the given context.
+
+Rating: 4.5\5
+
+EXPERIMENT 9: MULTI-STEP ARITHMETIC
+
+Prompt:
+Calculate the monthly salary expenses after a 10% salary increase and 5 employees leaving.
+
+Result:
+Given Information
+- Number of employees = 120
+- Monthly salary per employee = ₹25,000
+- Salary increase = 10%
+- Employees who leave = 5
+- Remaining employees = 120 − 5 = 115
+1. Original monthly salary expense
+\[
+120 \times 25,000 = ₹30,00,000
+\]
+
+Answer: ₹30,00,000
+2. New monthly salary per employee
+10% salary increase:
+\[
+25,000 \times \frac{10}{100} = ₹2,500
+\]
+
+New salary:
+\[
+25,000 + 2,500 = ₹27,500
+\]
+
+Answer: ₹27,500
+3. Total monthly salary expense for remaining employees
+Remaining employees = 115
+\[
+115 \times 27,500 = ₹31,62,500
+\]
+
+Answer: ₹31,62,500
+4. Difference between original and new monthly salary expenses
+\[
+31,62,500 - 30,00,000 = ₹1,62,500
+\]
+
+Answer: ₹1,62,500 increase
+Final Answers
+Question	Answer
+1. Original monthly salary expense	₹30,00,000
+2. New monthly salary per employee	₹27,500
+3. New expense for 115 employees	₹31,62,500
+4. Difference in expenses	₹1,62,500 increase
+Conclusion: The company's monthly salary expense increases by ₹1,62,500 even after 5 employees leave, because of the 10% salary increase.
+
+Verification:
+The correct new monthly salary expense is ₹31,62,500.
+The increase compared with the original expense is ₹1,62,500.
+
+Observation:
+ChatGPT correctly solved the multi-step salary calculation and provided the correct final monthly expense of ₹31,62,500. The result was verified manually using the calculations.
+
+Rating: 4\5
+
+
+EXPERIMENT 10: LOGIC PUZZLE
+
+Prompt:
+A farmer has 17 sheep. All but 9 run away. How many sheep are left?
+
+Result:
+
+Answer: 9 sheep.
+
+Explanation: "All but 9" means all sheep except 9 ran away. Therefore, 9 sheep are left.
+
+Observation:
+ChatGPT correctly understood the trick in the question. It recognised that "all but 9" means 9 sheep were left.
+
+Rating: 5/5
+
+BUSINESS SAFEGUARDS
+
+1. Verify important AI-generated information before using it.
+2. Keep human review for important business decisions.
+3. Protect customer data and never expose confidential information.
+4. Use clear prompts and restrict AI responses to approved information.
+5. Test the AI system regularly for errors, bias and incorrect answers.
