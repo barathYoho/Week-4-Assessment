@@ -1,0 +1,15 @@
+Classify the following customer support ticket.
+
+Choose one category:
+Billing, Technical, Account.
+
+Choose one priority:
+Low, Medium, High.
+
+Return only JSON in this format:
+{
+  "category": "Billing",
+  "priority": "High"
+}
+
+Ticket: {ticket}

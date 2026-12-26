@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "ticket": "I was charged twice for the same order. Please refund the extra payment.",
+    "category": "Billing",
+    "priority": "High"
+  },
+  {
+    "id": 2,
+    "ticket": "I would like to know when my monthly invoice will be available.",
+    "category": "Billing",
+    "priority": "Low"
+  },
+  {
+    "id": 3,
+    "ticket": "My recent payment failed, but the amount was deducted from my bank account.",
+    "category": "Billing",
+    "priority": "High"
+  },
+  {
+    "id": 4,
+    "ticket": "Can you explain the additional service fee on my latest bill?",
+    "category": "Billing",
+    "priority": "Medium"
+  },
+  {
+    "id": 5,
+    "ticket": "I need a copy of my payment receipt for last month's transaction.",
+    "category": "Billing",
+    "priority": "Low"
+  },
+  {
+    "id": 6,
+    "ticket": "The application crashes every time I try to open it.",
+    "category": "Technical",
+    "priority": "High"
+  },
+  {
+    "id": 7,
+    "ticket": "The dashboard takes a long time to load.",
+    "category": "Technical",
+    "priority": "Medium"
+  },
+  {
+    "id": 8,
+    "ticket": "I found a small spelling mistake on the settings page.",
+    "category": "Technical",
+    "priority": "Low"
+  },
+  {
+    "id": 9,
+    "ticket": "The website displays an error when I try to upload an important document.",
+    "category": "Technical",
+    "priority": "High"
+  },
+  {
+    "id": 10,
+    "ticket": "The search feature sometimes returns results that do not match my query.",
+    "category": "Technical",
+    "priority": "Medium"
+  },
+  {
+    "id": 11,
+    "ticket": "Someone changed my account password without my permission.",
+    "category": "Account",
+    "priority": "High"
+  },
+  {
+    "id": 12,
+    "ticket": "I forgot my password and need help resetting it.",
+    "category": "Account",
+    "priority": "Medium"
+  },
+  {
+  
+    "id": 13,
+    "ticket": "Please update the display name on my profile.",
+    "category": "Account",
+    "priority": "Low"
+
+  },
+  {
+    "id": 14,
+    "ticket": "I cannot access my account even after entering the correct password.",
+    "category": "Account",
+    "priority": "High"
+  },
+  {
+    "id": 15,
+    "ticket": "How can I change the email address linked to my account?",
+    "category": "Account",
+    "priority": "Medium"
+  }
+]
